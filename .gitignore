@@ -1,0 +1,39 @@
+# Virtual environments
+venv/
+env/
+ENV/
+.env
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# pip
+*.egg-info/
+dist/
+build/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Streamlit
+.streamlit/secrets.toml
+.streamlit/cache/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Data files (keep structure, ignore instance files)
+data/*.csv
+!data/sample_data.csv
+
+# Temporary files
+*.tmp
+*.log
